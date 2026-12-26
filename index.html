@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Controle de gesso</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://*.supabase.co; img-src 'self' blob: data: https://*.supabase.co; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#1746c7"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#14202b,#eef3f6);--soft:light-dark(#53626f,#a9b7c2);--line:light-dark(#d9dfe4,#2c363f);--sky:light-dark(#9bd6ef,#173a52);--pri:light-dark(#1746c7,#7ea2ff);--on:light-dark(#fff,#0b1220);--fill:light-dark(#eef2f5,#1b232a);--red:light-dark(#c8201a,#ff7a70);--ora:light-dark(#b34a00,#ffa257)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip;padding-bottom:92px}
+h1,h2,h3,p{margin:0}h1,h2,h3,.big{line-height:1.1;font-weight:800}h1{font-size:20px}h2{font-size:26px}h3{font-size:18px}
+button,select,input{font:inherit;font-size:16px;color:inherit;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px 12px}
+select,input{width:100%}input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--pri)}button{cursor:pointer;font-weight:600}
+.p{background:var(--pri)!important;color:var(--on)!important;border-color:var(--pri)!important}.bt{display:inline-flex;align-items:center;min-height:44px;border-radius:8px;border:1px solid var(--line);padding:8px 14px;font-weight:600;text-decoration:none;color:inherit}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}[hidden]{display:none!important}
+.soft{color:var(--soft);font-size:14px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sp{justify-content:space-between}
+.w{max-width:1100px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left))}main{padding-block:20px;width:100%}main h2{margin-bottom:12px}
+header{border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}header .w{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-block:10px}
+#aviso{background:var(--ora);color:var(--bg);font-weight:600;padding:8px 16px;font-size:14px}
+#stage{background:var(--sky);position:relative}#cv{display:block;width:100%;height:min(54vh,520px);touch-action:pan-y;cursor:grab}
+#read{position:absolute;left:16px;top:14px;pointer-events:none}#read .big{font-size:50px}#read p{font-weight:600}
+#cap{position:absolute;right:16px;top:14px;font-size:14px;font-weight:600;pointer-events:none}#cap span{display:flex;gap:6px;align-items:center;justify-content:flex-end}#cap i{width:14px;height:14px;border:1px solid var(--ink)}
+#time{display:flex;gap:10px;align-items:center;padding:0 16px 12px}#time button{white-space:nowrap;flex:none}button:disabled{opacity:.45}#topo{flex-wrap:nowrap;flex:none}#time input{padding:0;border:0;background:none;accent-color:var(--pri)}
+@media(min-width:900px){body.tower #lay{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}body.tower #stage{position:sticky;top:0;align-self:start;height:calc(100vh - 70px);display:flex;flex-direction:column}body.tower #cv{flex:1;height:auto;min-height:300px}}
+.li,.sv{border-top:1px solid var(--line);padding:14px 0}.bar{height:10px;background:var(--fill);border-radius:5px;overflow:hidden;margin-block:8px}.bar i{display:block;height:100%;background:var(--pri)}
+.ob{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0;font-weight:400;background:none}
+.tag{font-weight:600;font-size:14px;padding:2px 9px;border-radius:20px;background:var(--fill);white-space:nowrap}.r{color:var(--red)}.o{color:var(--ora)}.b{color:var(--pri)}
+.sv .st{width:170px}.sv .g{margin-top:8px}.sv .g select{flex:1;min-width:120px}.cm{margin-top:20px}.cm img{width:72px;height:72px;object-fit:cover;border-radius:8px;background:var(--fill)}
+label.f{display:grid;gap:4px;font-weight:600;font-size:14px}label.c{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600}.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;align-items:end;margin-block:12px 24px}.all{grid-column:1/-1}
+.msg{background:light-dark(#dff5d8,#1d3a24);border-radius:12px 12px 12px 2px;padding:12px 14px;margin-block:10px;overflow-wrap:anywhere;white-space:pre-line}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px;margin-block:16px 24px}.kp .big{font-size:32px}
+.file{position:relative;cursor:pointer}.file input{position:absolute;opacity:0;inset:0;width:100%}
+.seg{display:flex;background:var(--fill);border-radius:10px;padding:3px}.seg button{flex:1;border:0;background:none;color:var(--soft)}.seg [aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.col{display:flex;align-items:flex-end;gap:4px;height:120px;margin-block:8px 4px}.col i{flex:1;background:var(--pri);min-height:2px;border-radius:3px 3px 0 0}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding-bottom:env(safe-area-inset-bottom)}nav button{flex:1;max-width:150px;border:0;border-radius:0;min-height:60px;padding:2px 0;color:var(--soft);border-top:3px solid transparent;font-size:14px}nav [aria-current=page]{color:var(--pri);border-top-color:var(--pri)}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);width:max-content;max-width:90vw;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:600;z-index:9}#toast:empty{display:none}
+.login{max-width:420px;margin:auto}@media(max-width:380px){nav button{font-size:13px}}
+</style></head><body>
+<header><div class="w"><div><h1 id="tit">Controle de gesso</h1><p class="soft" id="sub"></p></div><div class="row" id="topo"></div></div></header>
+<div id="aviso" role="status" hidden></div>
+<div id="lay"><section id="stage" aria-label="Prédio em 3D" hidden><canvas id="cv" role="img" aria-label="Prédio em 3D: transparente é a fazer, colorido é pronto"></canvas>
+<div id="read"><div class="big" id="pct"></div><p id="when"></p></div>
+<div id="cap"><span>Pronto<i style="background:#1746c7"></i></span><span>A fazer<i></i></span><span>Sem frente<i style="background:#d9231c"></i></span><span>Retrabalho<i style="background:#f07800"></i></span></div>
+<div id="time"><button id="play" type="button">Ver evolução</button><input id="tl" type="range" min="0" max="100" value="100" aria-label="Linha do tempo da obra"></div></section>
+<main class="w" id="main"><p>Abrindo…</p></main></div>
+<nav id="nav" aria-label="Telas"></nav><div id="toast" role="status"></div>
+<script src="config.js"></script><script src="app.js"></script></body></html>
